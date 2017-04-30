@@ -110,5 +110,5 @@ var CONSTANT = 'global, non constant with var';
 //good
 let local = 'local with let';
 const CONSTANT = 'constant';
-
+```
 If there is anything else to add please add it or message me on Slack about it.
