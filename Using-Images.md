@@ -10,7 +10,7 @@ Add the image file to _/app/images/_, then create a reference to it in _/config/
 //implementation from _/screens/signin/signin.js_
 ```javascript
         <GenericTextInput
-          source={**images.usernameImg**}
+          source={images.usernameImg}
           placeholder="Username"
           onChangeText={(email) => updateState({ email })}
         />
