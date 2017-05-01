@@ -15,7 +15,7 @@ Add the image file to _/app/images/_, then create a reference to it in _/config/
           onChangeText={(email) => updateState({ email })}
         />
         <GenericTextInput
-          source={**images.passwordImg**}
+          source={images.passwordImg}
           placeholder="Password"
           onChangeText={(password) => updateState({ password })}
           secureTextEntry
