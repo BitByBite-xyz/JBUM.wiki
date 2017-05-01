@@ -8,7 +8,7 @@ Add the image file to _/app/images/_, then create a reference to it in _/config/
 `import images from '../config/images';`
 
 //implementation from _/screens/signin/signin.js_
-
+```javascript
         <GenericTextInput
           source={**images.usernameImg**}
           placeholder="Username"
@@ -21,6 +21,7 @@ Add the image file to _/app/images/_, then create a reference to it in _/config/
           secureTextEntry
           borderTop
         />
+```
 
 !!!NO MORE OF DIS import usernameImg from 
 
